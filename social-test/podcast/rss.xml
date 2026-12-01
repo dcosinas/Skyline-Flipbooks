@@ -25,7 +25,25 @@
   <podcast:guid>e5eb36b7-a63b-5c73-ac9e-3042833b0f72</podcast:guid>
   <podcast:locked>no</podcast:locked>
   <generator>vanguard_podcast_publish.py</generator>
-  <lastBuildDate>Sun, 29 Nov 2026 21:30:59 -0600</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 21:17:26 -0600</lastBuildDate>
+  <item>
+    <title>Vanguard Commute Briefing — Dec 1, 2026</title>
+    <description>The daily Commute Briefing from Skyline Vanguard — real-estate and insurance industry news for professionals, hosted by Tawny &amp; Paul. Get the Vanguard free every morning: https://skylineroofllc.com/vanguard
+
+Full edition: https://flipbooks.skylineroofllc.com/social-test/vanguard-podcast-2026-12-01/</description>
+    <link>https://flipbooks.skylineroofllc.com/social-test/vanguard-podcast-2026-12-01/</link>
+    <enclosure url="https://flipbooks.skylineroofllc.com/social-test/vanguard-podcast-2026-12-01.mp3" length="7625325" type="audio/mpeg"/>
+    <guid isPermaLink="false">https://flipbooks.skylineroofllc.com/social-test/vanguard-podcast-2026-12-01.mp3</guid>
+    <pubDate>Mon, 30 Nov 2026 21:00:00 -0600</pubDate>
+    <itunes:title>Vanguard Commute Briefing — Dec 1, 2026</itunes:title>
+    <itunes:summary>The daily Commute Briefing from Skyline Vanguard — real-estate and insurance industry news for professionals, hosted by Tawny &amp; Paul. Get the Vanguard free every morning: https://skylineroofllc.com/vanguard
+
+Full edition: https://flipbooks.skylineroofllc.com/social-test/vanguard-podcast-2026-12-01/</itunes:summary>
+    <itunes:image href="https://flipbooks.skylineroofllc.com/social-test/podcast/cover.jpg"/>
+    <itunes:duration>0:21:11</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vanguard Commute Briefing — Nov 30, 2026</title>
     <description>Let's start with the quake. A magnitude five on a Saturday morning, and it's leading the briefing. Why this one? Because of what it exposes more than what it broke. According to the AP, the quake struck offshore about three miles southwest of Manhattan Beach at about nine-thirty Pacific time on Saturday, November twenty-eighth. The AP calls the magnitude preliminary, and describes it as the largest quake in densely populated Southern California since twenty fourteen.
@@ -571,24 +589,6 @@ Full edition: https://flipbooks.skylineroofllc.com/social-test/vanguard-video-20
 Full edition: https://flipbooks.skylineroofllc.com/social-test/vanguard-video-2026-11-01/</itunes:summary>
     <itunes:image href="https://flipbooks.skylineroofllc.com/social-test/podcast/cover.jpg"/>
     <itunes:duration>0:19:19</itunes:duration>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Vanguard Commute Briefing — Oct 31, 2026</title>
-    <description>The daily Commute Briefing from Skyline Vanguard — real-estate and insurance industry news for professionals, hosted by Tawny &amp; Paul. Get the Vanguard free every morning: https://skylineroofllc.com/vanguard
-
-Full edition: https://flipbooks.skylineroofllc.com/social-test/vanguard-video-2026-10-31/</description>
-    <link>https://flipbooks.skylineroofllc.com/social-test/vanguard-video-2026-10-31/</link>
-    <enclosure url="https://flipbooks.skylineroofllc.com/social-test/vanguard-podcast-2026-10-31.mp3" length="7016637" type="audio/mpeg"/>
-    <guid isPermaLink="false">https://flipbooks.skylineroofllc.com/social-test/vanguard-podcast-2026-10-31.mp3</guid>
-    <pubDate>Fri, 30 Oct 2026 21:00:00 -0500</pubDate>
-    <itunes:title>Vanguard Commute Briefing — Oct 31, 2026</itunes:title>
-    <itunes:summary>The daily Commute Briefing from Skyline Vanguard — real-estate and insurance industry news for professionals, hosted by Tawny &amp; Paul. Get the Vanguard free every morning: https://skylineroofllc.com/vanguard
-
-Full edition: https://flipbooks.skylineroofllc.com/social-test/vanguard-video-2026-10-31/</itunes:summary>
-    <itunes:image href="https://flipbooks.skylineroofllc.com/social-test/podcast/cover.jpg"/>
-    <itunes:duration>0:19:29</itunes:duration>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:explicit>false</itunes:explicit>
   </item>
