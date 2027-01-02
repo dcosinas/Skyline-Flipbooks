@@ -26,7 +26,30 @@
   <podcast:guid>e5eb36b7-a63b-5c73-ac9e-3042833b0f72</podcast:guid>
   <podcast:locked>no</podcast:locked>
   <generator>vanguard_podcast_publish.py</generator>
-  <lastBuildDate>Thu, 31 Dec 2026 21:36:24 -0600</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 21:34:20 -0600</lastBuildDate>
+  <item>
+    <title>Vanguard Commute Briefing — Jan 2, 2027</title>
+    <description>Want this in your inbox? Get The Skyline Vanguard free every morning: https://skylineroofllc.com/vanguard
+
+The daily Commute Briefing from Skyline Vanguard — real-estate and insurance industry news for professionals, hosted by Tawny &amp; Paul.
+
+Full edition: https://flipbooks.skylineroofllc.com/social-test/vanguard-video-2027-01-02/</description>
+    <link>https://flipbooks.skylineroofllc.com/social-test/vanguard-video-2027-01-02/</link>
+    <enclosure url="https://flipbooks.skylineroofllc.com/social-test/vanguard-podcast-2027-01-02.mp3" length="7151853" type="audio/mpeg"/>
+    <guid isPermaLink="false">https://flipbooks.skylineroofllc.com/social-test/vanguard-podcast-2027-01-02.mp3</guid>
+    <pubDate>Fri, 01 Jan 2027 21:00:00 -0600</pubDate>
+    <itunes:title>Vanguard Commute Briefing — Jan 2, 2027</itunes:title>
+    <itunes:summary>Want this in your inbox? Get The Skyline Vanguard free every morning: https://skylineroofllc.com/vanguard
+
+The daily Commute Briefing from Skyline Vanguard — real-estate and insurance industry news for professionals, hosted by Tawny &amp; Paul.
+
+Full edition: https://flipbooks.skylineroofllc.com/social-test/vanguard-video-2027-01-02/</itunes:summary>
+    <content:encoded><![CDATA[<p>Want this in your inbox? <a href="https://skylineroofllc.com/vanguard">Get The Skyline Vanguard free every morning</a>.</p><p>The daily Commute Briefing from Skyline Vanguard — real-estate and insurance industry news for professionals, hosted by Tawny &amp; Paul.</p><p><a href="https://flipbooks.skylineroofllc.com/social-test/vanguard-video-2027-01-02/">Full edition</a></p>]]></content:encoded>
+    <itunes:image href="https://flipbooks.skylineroofllc.com/social-test/podcast/cover.jpg"/>
+    <itunes:duration>0:19:52</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vanguard Commute Briefing — Jan 1, 2027</title>
     <description>Want this in your inbox? Get The Skyline Vanguard free every morning: https://skylineroofllc.com/vanguard
@@ -714,29 +737,6 @@ Full edition: https://flipbooks.skylineroofllc.com/social-test/vanguard-video-20
     <content:encoded><![CDATA[<p>Want this in your inbox? <a href="https://skylineroofllc.com/vanguard">Get The Skyline Vanguard free every morning</a>.</p><p>The daily Commute Briefing from Skyline Vanguard — real-estate and insurance industry news for professionals, hosted by Tawny &amp; Paul.</p><p><a href="https://flipbooks.skylineroofllc.com/social-test/vanguard-video-2026-12-03/">Full edition</a></p>]]></content:encoded>
     <itunes:image href="https://flipbooks.skylineroofllc.com/social-test/podcast/cover.jpg"/>
     <itunes:duration>0:20:45</itunes:duration>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Vanguard Commute Briefing — Dec 2, 2026</title>
-    <description>Want this in your inbox? Get The Skyline Vanguard free every morning: https://skylineroofllc.com/vanguard
-
-The daily Commute Briefing from Skyline Vanguard — real-estate and insurance industry news for professionals, hosted by Tawny &amp; Paul.
-
-Full edition: https://flipbooks.skylineroofllc.com/social-test/vanguard-video-2026-12-02/</description>
-    <link>https://flipbooks.skylineroofllc.com/social-test/vanguard-video-2026-12-02/</link>
-    <enclosure url="https://flipbooks.skylineroofllc.com/social-test/vanguard-podcast-2026-12-02.mp3" length="7388157" type="audio/mpeg"/>
-    <guid isPermaLink="false">https://flipbooks.skylineroofllc.com/social-test/vanguard-podcast-2026-12-02.mp3</guid>
-    <pubDate>Tue, 01 Dec 2026 21:00:00 -0600</pubDate>
-    <itunes:title>Vanguard Commute Briefing — Dec 2, 2026</itunes:title>
-    <itunes:summary>Want this in your inbox? Get The Skyline Vanguard free every morning: https://skylineroofllc.com/vanguard
-
-The daily Commute Briefing from Skyline Vanguard — real-estate and insurance industry news for professionals, hosted by Tawny &amp; Paul.
-
-Full edition: https://flipbooks.skylineroofllc.com/social-test/vanguard-video-2026-12-02/</itunes:summary>
-    <content:encoded><![CDATA[<p>Want this in your inbox? <a href="https://skylineroofllc.com/vanguard">Get The Skyline Vanguard free every morning</a>.</p><p>The daily Commute Briefing from Skyline Vanguard — real-estate and insurance industry news for professionals, hosted by Tawny &amp; Paul.</p><p><a href="https://flipbooks.skylineroofllc.com/social-test/vanguard-video-2026-12-02/">Full edition</a></p>]]></content:encoded>
-    <itunes:image href="https://flipbooks.skylineroofllc.com/social-test/podcast/cover.jpg"/>
-    <itunes:duration>0:20:31</itunes:duration>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:explicit>false</itunes:explicit>
   </item>
